@@ -1,0 +1,35 @@
+==================================================
+  智慧树跨平台精简版 TUI（V1.3.0）
+==================================================
+
+【系统要求】
+- macOS / Windows 10·11 / Linux，Python 3.10+。
+- 默认调用本机 Google Chrome，也可在配置中改为 msedge 或 chromium。
+
+【安装与启动】
+macOS / Linux：
+  python3 -m venv .venv
+  .venv/bin/python -m pip install -r requirements.txt
+  .venv/bin/python main.py
+
+Windows（PowerShell）：
+  py -3 -m venv .venv
+  .venv\Scripts\python.exe -m pip install -r requirements.txt
+  .venv\Scripts\python.exe main.py
+
+【快速开始】
+1. 选择 7「配置与题库」填写 LLM API Base URL / Key / Model 等并测试解题通道。
+2. 选择 1「打开 / 置前 Chrome」，在弹出的浏览器窗口中登录智慧树并进入课程学习页、答题页或掌握度总览页。
+3. 回到终端选择 3 刷课、4 当前卷全自动刷题、5 批量刷掌握度或 6 仅采集当前解析页入库。
+
+【运行中快捷键】
+- p：暂停 / 恢复
+- s：停止当前任务
+- Enter 或 r：在 WAITING_HUMAN 时确认人工处理完成并继续
+- Ctrl+C：终止当前任务并返回主菜单
+
+【注意事项】
+- 默认浏览器通道为 chrome，可在配置菜单中改为 msedge 或 chromium。
+- 个人配置保存在 data/config.json，登录资料保存在 data/browser-profile，题库保存在 data/zhs.db，日志保存在 logs/app.log。
+- 遇到验证码、登录失效或提交前人工复核时，工具不会关闭浏览器，处理完成后按 Enter 或 r 继续。
+- 智慧树页面与解题 API 网络可独立配置（强制直连 / 继承系统代理 / 自定义代理）。

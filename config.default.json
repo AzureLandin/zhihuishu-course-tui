@@ -1,0 +1,84 @@
+{
+  "server": {
+    "host": "127.0.0.1",
+    "port": 18765
+  },
+  "browser": {
+    "profile_mode": "local",
+    "legacy_profile_dir": "",
+    "local_profile_dir": "data/browser-profile",
+    "start_url": "https://www.zhihuishu.com/",
+    "direct_no_proxy": true,
+    "doh_enabled": false,
+    "doh_template": "https://doh.pub/dns-query",
+    "edge_channel": "chrome"
+  },
+  "course": {
+    "mute_video": true,
+    "auto_answer_popup_quiz": true,
+    "ppt_max_wait_sec": 5.0,
+    "video_poll_sec": 4.0,
+    "max_units": 0,
+    "start_at": "",
+    "start_after": ""
+  },
+  "quiz": {
+    "auto_submit": true,
+    "mastery_target_pct": 85,
+    "max_retries_per_node": 3,
+    "use_unverified_bank": false,
+    "auto_harvest_review": true
+  },
+  "knowledge": {
+    "enabled": true,
+    "subject": "auto",
+    "custom_subject_prompt": "",
+    "recall_similar_bank": true,
+    "similar_bank_top_k": 3,
+    "use_wrong_exclusion": true,
+    "use_knowledge_docs": true,
+    "knowledge_top_k": 3,
+    "max_context_chars": 1800
+  },
+  "solver": {
+    "channel": "llm_api",
+    "timeout_sec": 120,
+    "network": {
+      "mode": "direct",
+      "proxy_url": ""
+    },
+    "llm_api": {
+      "provider_preset": "deepseek_flash",
+      "base_url": "https://api.deepseek.com/v1",
+      "api_key": "",
+      "model": "deepseek-flash",
+      "reasoning_effort": "low",
+      "temperature": 0.1
+    },
+    "vision": {
+      "enabled": false,
+      "mode": "auto",
+      "provider_preset": "glm_5_3_flash",
+      "base_url": "https://open.bigmodel.cn/api/paas/v4",
+      "api_key": "",
+      "model": "glm-5.3-flash",
+      "reasoning_effort": "low",
+      "network": {
+        "mode": "direct",
+        "proxy_url": ""
+      },
+      "timeout_sec": 35
+    },
+    "agent": {
+      "preset": "agy_cli",
+      "agy_cmd": "agy",
+      "agy_model": "gemini-4-hydrogen-low",
+      "codex_cmd": "codex",
+      "codex_model": "",
+      "dsh_cmd": "dsh",
+      "webhook_url": "",
+      "webhook_token": "",
+      "custom_cmd_template": ""
+    }
+  }
+}
